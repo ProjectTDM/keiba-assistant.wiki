@@ -1,1 +1,1 @@
-Welcome to the keiba-assistant wiki!
+Welcome to the 競馬アシスタント wiki!
