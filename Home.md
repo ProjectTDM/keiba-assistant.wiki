@@ -4,4 +4,4 @@ Welcome to the 競馬アシスタント wiki!
 (v4.0.0以降の使い方はPDF及びA5本で配布予定)
 ### [アップデート方法](アップデート方法)
 
-![logo](https://user-images.githubusercontent.com/55052380/159964952-3562c4e7-67f4-497a-bae3-f39df2a70d8b.png)
+![ロゴ](https://user-images.githubusercontent.com/55052380/222165803-c757595d-1a92-4bf6-8ab8-8036a3b2284d.png)
